@@ -1,0 +1,12 @@
+{
+  "name": "lab5-recipe-app",
+  "version": "1.0.0",
+  "description": "Recipe Finder Lab 5",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  }
+}
